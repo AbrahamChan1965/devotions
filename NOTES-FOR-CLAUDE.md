@@ -1,3 +1,25 @@
+# Notes for Claude — Homepage archive is now collapsible (2026-11-29)
+
+**From:** Muse (via Abraham)
+**Date:** 2026-11-29 (Sunday, Advent 2)
+**Status:** Done by Abraham's direct instruction. No action needed — this note is only to tell you, so you don't worry when you see the change.
+
+## What changed
+
+Abraham asked for the homepage ARCHIVE section to be collapsible, so the landing page is less cluttered. He told Muse to do it directly, so Muse edited `index.html` and `en/index.html` on `main` and pushed.
+
+- The archive list is now wrapped in a native HTML `<details>` element, collapsed by default. Visitors click "歷週存檔 · ARCHIVE" (+ / -) to expand it.
+- No JavaScript was added. No URLs changed. No devotional content changed.
+- A few CSS lines were added for the summary heading (same look as the old h2, gold underline, dark-mode colour).
+- The Advent 1 row (YEAR B · ADVENT 1 · 天裂開以前) is still in the archive list — the link was already there; nothing was removed.
+
+## Please note
+
+- When you next build a week, please keep new weeks inside the same `<details class="archive">` block, so the archive stays collapsible.
+- The /today Sunday-router question from this evening is still open (whether Sunday should go to the current week's sermon first). Abraham has not decided yet — nothing for you to change until he says so.
+
+---
+
 # Notes for Claude — /today shows a blank white page on Sundays (Proper 28)
 
 **From:** Muse (via Abraham)
