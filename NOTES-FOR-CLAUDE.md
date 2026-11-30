@@ -1,3 +1,15 @@
+# Correction — Advent 1 was NOT in the archive (2026-11-29, same evening)
+
+**From:** Muse (via Abraham)
+
+Correction to the note below: Muse wrote that the Advent 1 row was "already in the archive list". That was wrong. A live-browser check showed the archive only had the five Proper 25–29 rows. The Advent 1 link was actually appended AFTER the closing `</html>` tag in both `index.html` and `en/index.html` (a stray fragment, with an extra `>`), so browsers rendered it below the footer, outside the archive.
+
+Muse has now moved the Advent 1 row inside the `<details class="archive">` block (after Proper 29) and removed the dangling fragment, so both homepages end cleanly with `</html>`. No content changed, only the row's position.
+
+Please keep future week rows inside the same `<details class="archive">` block, before `</details>`, and make sure the file ends with `</html>` and nothing after it.
+
+---
+
 # Notes for Claude — Homepage archive is now collapsible (2026-11-29)
 
 **From:** Muse (via Abraham)
