@@ -29,7 +29,7 @@ God, give me the patience to hear what is here before I decide what it means for
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Isaiah speaks of “a garland for ashes” (61:3). Read the whole sentence. The ones receiving the garland are people in mourning. God does not wait for them to put away the ashes or tell a better story about their lives.
+Isaiah speaks of “a garland for ashes” (Isaiah 61:3, WEB). Read the whole sentence. The ones receiving the garland are people in mourning. God does not wait for them to put away the ashes or tell a better story about their lives.
 
 ## Listen to the verbs
 
@@ -38,6 +38,10 @@ In verse 1, the one whom God sends will “bind up the broken hearted.” Think 
 Next comes the announcement of release. A bandage is not a key. Some hurts need tenderness; some situations also need someone to stop keeping another person bound. In verse 8 the Lord says he loves justice. If someone is owed wages, a kind word is not a substitute for paying them. If another person has harmed you, this is not a demand that you make peace with them or put yourself back within their reach.
 
 Verse 4 lets us see beyond the day a wound is first dressed. The ruins still need rebuilding. Ask God to help you hear the difference between the promise of repair and the pressure to look as if nothing happened.
+
+## Joy Sunday: Let God grow the joy
+
+Read Isaiah 61:10–11. The singer rejoices because God has clothed them with salvation. Then Isaiah takes us to a garden. Just as a garden brings up what was planted, God will bring righteousness and praise into view. That is a good way to approach the Third Sunday of Advent, often called Joy Sunday. On Wednesday there will still be tears in the psalm. On Friday there may be just one honest thing to give thanks for. If you don't feel joy today, you don't have to make it happen. Listen to what God says he will do.
 
 ## Stay with a line
 
@@ -77,7 +81,7 @@ Lord, remember the people who have to get up and go to work while they wait for 
 
 # Stand Where John Can Be Heard
 
-**December 10, 2026｜Thursday · Ignatian Contemplation**
+**December 10, 2026｜Thursday · Ignatian Contemplation (contemplation loci)**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
@@ -131,37 +135,24 @@ God, help me tell the truth about what hurts and be grateful for what is actuall
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-> Review draft. The Saturday focus is tentative; the week’s themes are not final.
+Tomorrow Isaiah will speak of “a garland for ashes” (Isaiah 61:3). The people receiving it are still in mourning. God does not ask them to wash their faces before he comes near. Tomorrow is Joy Sunday. If you arrive with grief, this promise is for you as much as it is for the person who comes ready to sing.
+
+Read one verse further. In verse 4 the people begin to rebuild what has been in ruins. A promise of joy does not mean their home is already repaired. It means that God has not finished with people who have lost a great deal. Think of an ordinary thing that can be hard after a loss: making a meal, sorting through the post, going back to a place for the first time. If you're keeping company with someone who mourns, ask what you could do alongside them. Let them decide whether today is the day.
 
 **Sunday readings:** Isaiah 61:1–4, 8–11; Psalm 126; 1 Thessalonians 5:16–24; John 1:6–8, 19–28.
 
-**Synagogue readings:** On 2 Tevet, the eighth day of Hanukkah, the full Torah portion is *Miketz* (Genesis 41:1–44:17). The special reading is Numbers 7:54–8:4. The reading from the Prophets is 1 Kings 7:40–50. Local reading practices can vary. ([Hebcal reading schedule](https://www.hebcal.com/sedrot/miketz-20261212))
+## Joseph and Hanukkah in the background
 
-## A man brought up from prison
+Today's Torah portion is *Miketz* (Genesis 41:1–44:17). On 2 Tevet, the eighth day of Hanukkah, the special reading is Numbers 7:54–8:4, and the reading from the Prophets is 1 Kings 7:40–50. Local practice can vary. ([Hebcal reading schedule](https://www.hebcal.com/sedrot/miketz-20261212))
 
-Joseph has been out of sight for two years. The cupbearer he helped has been back at work all that time. Then Pharaoh has a dream that no one can explain. He sends for Joseph. Before he goes in, Joseph shaves and puts on different clothes (Genesis 40:23–41:14).
+Pharaoh sends for Joseph. Joseph shaves, changes his clothes, and goes in. Pharaoh tells him what he has heard about his ability to interpret dreams. Joseph answers by giving God the credit (Genesis 41:14–16). Joseph needs new clothes to appear before a king. In Isaiah, God is the one who clothes people who are still grieving. Neither story has to stand in for the other.
 
-Stop there for a moment. How quickly can a person change his clothes? How long does it take to believe that someone in front of you can see more than the worst thing that happened to you?
-
-Pharaoh wants to know if Joseph can interpret dreams. Joseph gives God the credit before he gives the king an answer (Genesis 41:15–16). Later, when his brothers arrive looking for food, the better clothes do not settle what happened between them. The reading ends with Benjamin accused and the family still in trouble (Genesis 44:1–17). Leave the story there for today. It has not tied up its loose ends yet.
-
-## The last day of Hanukkah
-
-If we are reading with Jewish neighbors, we can start by asking how the readings belong to their day. In Jewish practice, the eight festival lights were lit on Friday before Shabbat began. The eighth day is also called *Zot Chanukah*, a name drawn from the words about the dedication of the altar in Numbers 7:84. In the special reading we hear about the offerings and then about Aaron setting up the lamps. In Kings we hear a list of things made for Solomon’s temple, including lampstands and the ordinary tools used to tend the lights (1 Kings 7:48–50). Hanukkah remembers the later rededication of the temple. ([Chabad’s calendar and notes for the eighth day](https://www.chabad.org/calendar/view/day.asp?tdate=12%2F12%2F2026))
-
-There is a good question to ask at the table: What makes a festival stay with a family after the last lights have gone out? Let the person who keeps the festival answer in their own words. We do not have to agree on everything to learn to listen. Christians received these Scriptures from the Jewish people. We owe them more than a polite pause before saying what we already think.
-
-## What Advent brings to our side of the table
-
-Tomorrow, Isaiah will speak about people in Zion who have been sitting in ashes. God promises them a new headdress and a reason to stand up again (Isaiah 61:1–4). Joseph’s clean clothes are for an audience with an Egyptian king. Isaiah’s promise is to a people who have lost much more than clothes. The two passages carry different stories. Read next to each other, they make me ask who gets an invitation to walk through a door again, and who is left outside.
-
-As Christians, we wait for Jesus, who came to people others passed by and who will come again. There is room in that waiting to admit what we have not been willing to see. Think of someone you only hear about when something goes wrong. What would you learn if you let that person tell you about an ordinary day?
+The additional readings speak of Aaron tending lamps and of tools made for Solomon's temple. Jewish neighbors hear these readings during a festival that remembers the temple's later rededication. ([Chabad’s notes for the eighth day](https://www.chabad.org/calendar/view/day.asp?tdate=12%2F12%2F2026)) If a Jewish friend wants to talk about Hanukkah, ask what they look forward to about the last night. Listen for their answer, not for a way to turn it into yours.
 
 ## A practice for today
 
-1. Read Genesis 41:14–16 aloud. Take one full breath between the change of clothes and Joseph’s answer. What do you hear that you missed on the first reading?
-2. Read Numbers 7:84 and 8:1–4 alongside the Jewish calendar note. If you have a Jewish friend who wants to talk about the festival, ask what part of it they look forward to. You don’t need to turn their answer into a point of your own.
-3. If you sit with someone who is grieving today, let silence have a place at the table. You don’t have to find a happier ending for them.
+1. Read Isaiah 61:3 aloud and pause over the words about those who mourn. Bring one person to mind without deciding for them what getting better should look like.
+2. Read Genesis 41:14–16. Then think of someone you could sit with today without trying to give their story a happier ending.
 
 ## Closing prayer
 
