@@ -1,163 +1,107 @@
-# Read the Whole Week First
+# Read While We Wait
 
 **December 7, 2026｜Monday · Lectio**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Give yourself enough time to read all four passages from beginning to end. You don't need to find the week's message before you start. A song does not sound like the end of a letter, and a prophet's announcement does not sound like a conversation by the water. Hear each in its own voice.
+There is a prayer near the end of Paul's letter: “May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ” (1 Thessalonians 5:23, WEB). I want to keep the whole prayer in earshot as we read this morning. We are waiting for Christ to return. We can give each of Sunday's four readings time to speak.
 
-## Four readings, four places to stop
+**Isaiah 61:1–4, 8–11.** Read as far as the garden at the end. Before you get there, hear the news given to people who mourn and people who are held captive. There is a city to rebuild, and God says plainly what he thinks of robbery. Then the reading gives us clothes for a wedding and things coming up out of the earth. Stay long enough to hear who makes them grow.
 
-1. **Isaiah 61:1–4, 8–11.** Notice who receives the good news. At first the people are mourning. By verse 4 they are rebuilding. Before you leave Isaiah, notice what the Lord says about justice in verse 8.
-2. **Psalm 126.** Read all six verses without skipping the turn in verse 4. The people have a story they can tell about God bringing them back. What are they still asking God to do?
-3. **1 Thessalonians 5:16–24.** Read it as the closing of a letter. Underline one thing Paul asks the readers to do. Put a circle around one thing he says God will do.
-4. **John 1:6–8, 19–28.** First hear the narrator tell you why John came. Then hear the questions the people from Jerusalem ask him. What would those people have missed if they had walked away after the first answer?
+**Psalm 126.** Say it aloud if you can. For three verses you're listening to people tell the story of a homecoming. They laughed. Then they ask the Lord to restore them again. Leave a little silence between the two parts. There are tears in the last lines, and the people shedding them have seed to sow.
 
-If your church reads Mary's song instead of the psalm, read Luke 1:46–55 in one sitting as well. Notice where the song shifts from what God has done for Mary to what God does for others.
+**1 Thessalonians 5:16–24.** Go back to Paul's letter and read the whole closing passage. Someone hearing it in church would hear the calls to rejoice, give thanks and test what they hear. Then they would hear Paul ask God to keep them until Jesus comes. The letter ends by telling them who will see to it: the God who called them is faithful.
 
-## Leave a question open
+**John 1:6–8, 19–28.** Read the few lines about the light, then listen to the questions at Bethany beyond the Jordan. The visitors want to know who John is. John says there is someone standing among them whom they don't know. The conversation ends without the visitors telling us what they made of that. Leave the words in front of you for a moment.
 
-Write four short notes, one for each reading. A question is as useful as an answer. You might put a mark beside a verse you want to hear again on its own. This week we'll slow down with Isaiah, pray the psalm, stand in John's Gospel scene, and put a line of Paul's letter into practice. Saturday we listen to the synagogue readings in their own setting.
+On my way into the rest of the day, I want to remember how quickly the psalm changes from laughter to prayer. If a different line stays with you, take that one with you. We have time to hear it again.
 
-God, give me the patience to hear what is here before I decide what it means for me. Keep me willing to come back to whatever I don't yet understand. Amen.
+Lord Jesus, keep us close to you as we wait. When the work we see is still unfinished, help us hear what you have promised. Amen.
 
 ---
 
-# Ashes Are Not the Last Word
+# A Garland for Ashes
 
 **December 8, 2026｜Tuesday · Meditatio**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Isaiah speaks of “a garland for ashes” (Isaiah 61:3, WEB). Read the whole sentence. The ones receiving the garland are people in mourning. God does not wait for them to put away the ashes or tell a better story about their lives.
+Isaiah has a small phrase for people whose lives have come apart: “a garland for ashes” (Isaiah 61:3, WEB). Say it slowly. In Isaiah's sentence the people who receive the garland are still mourning. Nobody has asked them to get up and look presentable first.
 
-## Listen to the verbs
+Earlier in the passage the messenger is sent to bind up broken hearts. Think of a hand holding a bandage while the person with the wound says, “Wait. That hurts.” You stop. You don't tell them they shouldn't feel it. When the neighbor you've come to visit tells you the same part of the story twice, give them time to finish it twice.
 
-In verse 1, the one whom God sends will “bind up the broken hearted.” Think of how slowly a person moves when putting a bandage on someone else's wound. You listen if they say, “That hurts.” Now read Isaiah again. How does the pace of that image change the way you hear the promise?
+The same messenger announces release to people held captive. A tender visit matters, but it won't open a locked door. Near the end of the reading, God says he loves justice and hates robbery (61:8). It's worth asking whether there is something a person has been waiting for you to return. Remembering them in prayer does not excuse keeping it.
 
-Next comes the announcement of release. A bandage is not a key. Some hurts need tenderness; some situations also need someone to stop keeping another person bound. In verse 8 the Lord says he loves justice. If someone is owed wages, a kind word is not a substitute for paying them. If another person has harmed you, this is not a demand that you make peace with them or put yourself back within their reach.
+In verses 10 and 11 there are wedding clothes, and then a garden. God's promise is that righteousness and praise will spring up. This is the joy we look toward on the Third Sunday of Advent. The ground may still look bare where you are. God hasn't asked you to make it look green by Sunday. We wait for Jesus to return, and this is one of the things we are waiting to see: people who have lost so much can put on what God has promised them.
 
-Verse 4 lets us see beyond the day a wound is first dressed. The ruins still need rebuilding. Ask God to help you hear the difference between the promise of repair and the pressure to look as if nothing happened.
-
-## Joy Sunday: Let God grow the joy
-
-Read Isaiah 61:10–11. The singer rejoices because God has clothed them with salvation. Then Isaiah takes us to a garden. Just as a garden brings up what was planted, God will bring righteousness and praise into view. That is a good way to approach the Third Sunday of Advent, often called Joy Sunday. On Wednesday there will still be tears in the psalm. On Friday there may be just one honest thing to give thanks for. If you don't feel joy today, you don't have to make it happen. Listen to what God says he will do.
-
-## Stay with a line
-
-Choose one line from Isaiah 61:1–4. Say it once, pause, then say it again more slowly. On a third reading, listen for the person the line is for. It may be you; it may be someone you have been able to pass without noticing. Don't rush to decide what to say to them. Ask first what they might need.
-
-Lord, meet me where the hurt is still real. If I have kept back something that belongs to another person, give me the courage to return it. Amen.
+Lord Jesus, come. Keep me close to the people who are still hurting. Show me what I can put right with my own hands. The rest is more than I can do, and I leave it with you. Amen.
 
 ---
 
-# Give the Tears a Voice
+# A Prayer Before the Harvest
 
 **December 9, 2026｜Wednesday · Oratio**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-“Those who sow in tears will reap in joy” (Psalm 126:5). This morning let the psalm set the order of your prayer. You do not have to begin where you wish you were.
+In Psalm 126, even the neighbors can tell that something has happened. “The LORD has done great things for them,” they say (Psalm 126:2, WEB). The people answer in the next verse: yes, he has done great things for us. I want to let their answer become ours for a moment.
 
-## Remember, then ask
+Lord, thank you for the good we did not see coming. Some of us have been so long in trouble that it is hard to remember how we sounded when we laughed. Let us hear the people in this psalm. Let us borrow their song until we have a voice for it ourselves.
 
-Read verses 1–3 first. The singers remember being so surprised at what God did that it felt like a dream. Let one ordinary memory come back, if it will: a friend picked up the phone, a door opened, someone made space for you. You don't need to call it the end of the trouble.
+Then the psalm asks, “Restore our fortunes again, LORD, like the streams in the Negev” (Psalm 126:4). Again. The word belongs in the prayer. Lord, there are things we have asked you for more than once. We bring them to you again. We remember those who are still waiting to hear from someone far away. Be near them in the quiet after they put the phone down.
 
-God, thank you for what I almost forgot: ______.
+By the last verse, a person is walking out to sow. The seed is in his hands, and the tears are still on his face. Lord, have mercy on those who know what that walk feels like. Some will go out to work this morning with grief nobody there knows about. Give them someone who will notice and stay.
 
-Now read verse 4. The psalm hasn't finished. It asks for life to come again, like water returning to desert streams. Let your prayer change its tone when the psalm does. Yesterday's help is not a reason to keep today's need quiet.
-
-Lord, here is the place I can't make green on my own: ______.
-
-## Ask for someone by name
-
-Read the last two verses. Bring to mind a person still doing something that takes courage while they grieve. Don't imagine that you know what they feel. Say their name and ask God to sustain them. If it is your own name today, say it just as plainly. The psalm lets the tears and the sowing belong to the same person.
-
-Sit without speaking for a moment. If the only word you have left is “again,” pray it. God has heard that word before.
-
-Lord, remember the people who have to get up and go to work while they wait for news. Keep them company. Bring back what gives life. Give us enough for this day. Amen.
+Come, Lord Jesus. We cannot see the harvest yet. Keep us from leaving one another to walk to the field alone. Amen.
 
 ---
 
-# Stand Where John Can Be Heard
+# Near Enough to Hear
 
 **December 10, 2026｜Thursday · Ignatian Contemplation (contemplation loci)**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-“He was not the light” (John 1:8). Leave that sentence open while you read John 1:6–8 and 19–28. Then read the scene again, this time as someone present rather than someone looking for an explanation.
+“Among you stands one whom you don’t know” (John 1:26, WEB). Read John 1:6–8 and 19–28. Picture a place where you could hear that sentence. The Gospel gives us the name: Bethany beyond the Jordan. I would stand just behind the people who came from Jerusalem.
 
-## Make room at Bethany
+They ask, “Who are you?” Say the question quietly. Listen to John answer: “I am not the Christ” (John 1:19–20). For a moment all you see is the man being questioned. Let his answer draw your eyes away from him. You don't have to supply a face for the one John is speaking about.
 
-Verse 28 locates the encounter in Bethany beyond the Jordan. John is baptizing. Priests and Levites have come from Jerusalem to question him. Pick a place within hearing. Ask Jesus to let you know him here, not just to let you picture a river. Anything you supply with your imagination is a way to pray, not something the Gospel reports. If pictures do not come, stay with the words.
+John says he baptizes in water. If it helps you pray, picture your fingertips just touching it. You might imagine the smell of the ground by the water. These are details you bring to prayer; John doesn't tell us what the water felt like or what the place smelled like. If those details don't come, stay with what you can hear. John speaks of a sandal strap he isn't worthy to loosen (John 1:26–27).
 
-1. **Sight.** Let your attention go first where the visitors' attention goes: to John. Now hear him say, “among you stands one whom you don’t know” (1:26). Look again without deciding what Jesus looks like. Is there room in your field of vision for someone you weren't looking for?
-2. **Hearing.** Say the question out loud: “Who are you?” (1:19). Listen to John's plain answer, “I am not the Christ” (1:20). Give the answer a full breath before you go on. Don't supply a tone of voice you need other people to hear.
-3. **Smell.** John says, “I baptize in water” (1:26). Imagine breathing in beside the water. Perhaps you notice something like wet earth; perhaps nothing. As you breathe out, return to John's words. Ask for the attention to notice the Lord in a place you think you know.
-4. **Touch.** Let your fingers open. Imagine touching the water, then hear John speak of a sandal strap (1:27). Feel the difference between an open hand and a hand that has to hold on to its place. There is no need to imagine touching Jesus himself.
-5. **Taste.** Come back to what John was sent to do: “testify about the light” (1:8). Take the words slowly enough to savor them. What does it taste like to give someone else the attention for once? Don't force it to taste sweet.
+I come back to the words “testify about the light” (John 1:8). Say them slowly enough to taste what they offer. There can be a quiet relief in knowing that the light doesn't depend on us. If that relief doesn't come, sit with the words a little longer. You can still speak to Jesus from where you're standing.
 
-Stay with whichever word held you longest; you don't have to repeat all five steps. Speak to Jesus in your own words, then leave a little room for silence.
-
-Jesus, help me recognize you without needing to be the person everyone notices. Amen.
-
-Practice adapted from [Ignatius of Loyola, *Spiritual Exercises*, §§47, 121–126](https://www.orderofthecommonlife.org/spiritual-exercises-full-text).
+Lord Jesus, when you come again, let us know you. Even now, turn my eyes from the people I find easiest to notice. Let John's words stay with me after I get up. Amen.
 
 ---
 
-# Thank God for Something Real
+# Before You Answer
 
 **December 11, 2026｜Friday · Teaching and Practice**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Paul writes, “Always rejoice” (1 Thessalonians 5:16). A few lines earlier in the letter, he has already spoken to people grieving the dead (4:13–18). He doesn't tell them to stop grieving. That matters when we try to live out these words rather than just quote them.
+“Don’t quench the Spirit” (1 Thessalonians 5:19, WEB). Paul writes that to a whole church. Some of the words spoken there may be hard to hear. He also tells them to test what they hear. A church can do both. It can listen without handing over its judgment.
 
-## Put thanks where it belongs
+At a meeting someone finally says, “We left her out.” You may know exactly how it happened, and you may have your answer ready. Give that person enough time to finish. That is one thing you can do today. Let the question stand for a moment: did we leave her out? You can test what was said against what you know and what Jesus asks of us. If there is truth in it, don't let your embarrassment be what decides whether it gets heard.
 
-“In everything give thanks” (5:18). Pick a hard moment from this week. Tell God straight what made it hard. Then notice one thing in or around it that you can honestly thank him for. A neighbor who shoveled your steps does not take away the difficult diagnosis. You can still thank God for the neighbor. If you have nothing you can honestly name, let “Pray without ceasing” (5:17) be enough for now. Ask for help.
+Paul tells the same people to rejoice, keep praying, and give thanks. He has already written to them about grief (1 Thessalonians 4:13–18). A church does not become joyful by refusing to hear its grief or by hurrying past the person who tells it something hard. Sometimes the only thanks you mean that day are for the person who told you the truth. Say those thanks plainly.
 
-## Be willing to hear and willing to test
+Paul prays that God will keep the whole church until Jesus comes. It is God who is faithful at the end of this letter, even when the church has more to learn about listening.
 
-Read verses 19–22 together. Paul tells the church not to quench the Spirit, not to dismiss prophecy, and to test what it hears. Try this in one conversation today. When someone raises a concern, give them time to finish. Then weigh what they said. Does it square with Scripture? Does it take the well-being of the people involved seriously? An impulse is not a command just because it feels strong. If the decision has consequences for someone else, listen to a wise person before acting.
-
-## Try it once
-
-Thank one person today for a specific thing they did. Before bed, recall one moment you listened instead of brushing the words away. If you missed the chance, ask God for another. Verse 24 leaves the final word with the One who calls us and is faithful, not with our performance.
-
-God, help me tell the truth about what hurts and be grateful for what is actually good. Let me hear, test, and keep what is good. Amen.
+God of peace, keep us ready for Christ to come. Help me hear the person I am already preparing to answer. Give me the courage to keep what is good. Amen.
 
 ---
 
-# Before Joseph Spoke
+# A Garland for Those Who Grieve
 
-**Saturday, December 12, 2026 | Toward the Third Sunday of Advent · Sabbatum**
+**December 12, 2026｜Saturday · Sabbath**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Tomorrow Isaiah will speak of “a garland for ashes” (Isaiah 61:3). The people receiving it are still in mourning. God does not ask them to wash their faces before he comes near. Tomorrow is Joy Sunday. If you arrive with grief, this promise is for you as much as it is for the person who comes ready to sing.
+Tomorrow we will hear about “a garland for ashes” (Isaiah 61:3, WEB). I keep coming back to the people Isaiah is talking about. They're still mourning. God gives them something to wear, but first he sees them as they are. Tomorrow is Joy Sunday; a person who comes in tears belongs there.
 
-Read one verse further. In verse 4 the people begin to rebuild what has been in ruins. A promise of joy does not mean their home is already repaired. It means that God has not finished with people who have lost a great deal. Think of an ordinary thing that can be hard after a loss: making a meal, sorting through the post, going back to a place for the first time. If you're keeping company with someone who mourns, ask what you could do alongside them. Let them decide whether today is the day.
+Today is the eighth day of Hanukkah. Jewish congregations read *Miketz* (Genesis 41:1–44:17); the festival readings include Numbers 7:54–8:4 and 1 Kings 7:40–50. These are readings for a day when Jewish neighbors remember the rededication of the temple. If we are reading together, I would ask which part of the reading they return to year after year. I would like to hear their answer before offering mine. ([Synagogue reading schedule](https://www.hebcal.com/sedrot/miketz-20261212))
 
-**Sunday readings:** Isaiah 61:1–4, 8–11; Psalm 126; 1 Thessalonians 5:16–24; John 1:6–8, 19–28.
+Joseph comes out of prison, changes his clothes, and stands before Pharaoh. Pharaoh speaks first, about the dream no one can explain. Joseph answers by giving God the credit (Genesis 41:14–16). Joseph needs to change his clothes before he sees the king. Isaiah's mourners receive something they cannot give themselves. I can tell my neighbor what I hear in that promise without asking them to hear their festival the way I hear Advent.
 
-## Joseph and Hanukkah in the background
-
-Today's Torah portion is *Miketz* (Genesis 41:1–44:17). On 2 Tevet, the eighth day of Hanukkah, the special reading is Numbers 7:54–8:4, and the reading from the Prophets is 1 Kings 7:40–50. Local practice can vary. ([Hebcal reading schedule](https://www.hebcal.com/sedrot/miketz-20261212))
-
-Pharaoh sends for Joseph. Joseph shaves, changes his clothes, and goes in. Pharaoh tells him what he has heard about his ability to interpret dreams. Joseph answers by giving God the credit (Genesis 41:14–16). Joseph needs new clothes to appear before a king. In Isaiah, God is the one who clothes people who are still grieving. Neither story has to stand in for the other.
-
-The additional readings speak of Aaron tending lamps and of tools made for Solomon's temple. Jewish neighbors hear these readings during a festival that remembers the temple's later rededication. ([Chabad’s notes for the eighth day](https://www.chabad.org/calendar/view/day.asp?tdate=12%2F12%2F2026)) If a Jewish friend wants to talk about Hanukkah, ask what they look forward to about the last night. Listen for their answer, not for a way to turn it into yours.
-
-## A practice for today
-
-1. Read Isaiah 61:3 aloud and pause over the words about those who mourn. Bring one person to mind without deciding for them what getting better should look like.
-2. Read Genesis 41:14–16. Then think of someone you could sit with today without trying to give their story a happier ending.
-
-## Closing prayer
-
-God of Abraham, Isaac, and Jacob,  
-thank you for the people who have carried these words across generations.  
-Give our Jewish neighbors peace. Make us good guests and careful listeners.  
-Lord Jesus, remember those who still sit in ashes.  
-Keep us beside them long enough to hear what they need. Amen.
+Father, give our Jewish neighbors peace. By your Spirit, make us good listeners. As we wait for Jesus, who gave us the new covenant and will come again, teach us to sit with someone who is grieving without telling them to cheer up. Amen.
