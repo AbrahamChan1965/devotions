@@ -1,25 +1,28 @@
-# Read the Whole Week First
+# Read to the End
 
 **December 7, 2026｜Monday · Lectio**
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Give yourself enough time to read all four passages from beginning to end. You don't need to find the week's message before you start. A song does not sound like the end of a letter, and a prophet's announcement does not sound like a conversation by the water. Hear each in its own voice.
+At the start of the week, read all four of Sunday's passages. The notes below help you find your place, but the job today is to read the passages themselves. Let a question wait in the margin. Read to the end before you decide which sentence you want to come back to.
 
-## Four readings, four places to stop
+### Four readings for one sitting
 
-1. **Isaiah 61:1–4, 8–11.** Notice who receives the good news. At first the people are mourning. By verse 4 they are rebuilding. Before you leave Isaiah, notice what the Lord says about justice in verse 8.
-2. **Psalm 126.** Read all six verses without skipping the turn in verse 4. The people have a story they can tell about God bringing them back. What are they still asking God to do?
-3. **1 Thessalonians 5:16–24.** Read it as the closing of a letter. Underline one thing Paul asks the readers to do. Put a circle around one thing he says God will do.
-4. **John 1:6–8, 19–28.** First hear the narrator tell you why John came. Then hear the questions the people from Jerusalem ask him. What would those people have missed if they had walked away after the first answer?
+**Isaiah 61:1–4, 8–11.** Follow the people who receive the news. Look at who is mourning at the start and who will be repairing the ruined places by verse 4. In verse 8, listen to the Lord speak about justice. The reading ends with a garden. Isaiah uses it to show what God will bring to life. Read that far before you turn the page.
 
-If your church reads Mary's song instead of the psalm, read Luke 1:46–55 in one sitting as well. Notice where the song shifts from what God has done for Mary to what God does for others.
+**Psalm 126.** Read this one out loud. The people start by remembering what God did. In verse 4 they stop telling the story and ask him for help again. Let that change reach your voice. If your church reads Mary's song instead, read Luke 1:46–55. Listen to how far the song travels from Mary's own life by the time she gets to the end.
 
-## Leave a question open
+**1 Thessalonians 5:16–24.** Imagine hearing the end of this letter read to the whole church. Don't stop after the first three instructions. Paul also tells the church how to weigh what it hears. Then he prays for the people. The last sentence tells them what they can count on God to do.
 
-Write four short notes, one for each reading. A question is as useful as an answer. You might put a mark beside a verse you want to hear again on its own. This week we'll slow down with Isaiah, pray the psalm, stand in John's Gospel scene, and put a line of Paul's letter into practice. Saturday we listen to the synagogue readings in their own setting.
+**John 1:6–8, 19–28.** Read first what the Gospel tells us about John, then read the questions he has to answer. Hear him speak of someone who is already there. What would you have missed if you'd walked away as soon as John said who he wasn't? Before you leave the passage, find the place name in verse 28.
 
-God, give me the patience to hear what is here before I decide what it means for me. Keep me willing to come back to whatever I don't yet understand. Amen.
+### Don't close the question
+
+Go back to one line. Read what's on either side of it. Perhaps you heard Paul's call to rejoice and still have the sound of Psalm 126 in your ears. Keep both lines if you need to. You can put a question mark beside them and come back another day.
+
+Tomorrow we'll stay with Isaiah. On Wednesday we'll let the psalm lead our prayer. Thursday brings us back to the place where John spoke. On Friday we'll see what it looks like to do one thing Paul asks. Saturday we'll listen to the synagogue readings in their own setting. Today, give each passage a fair hearing. Mark one place where you want to begin again.
+
+God, help me listen without always looking for a quick answer. Keep the words I need near enough that I can find them again. Amen.
 
 ---
 
