@@ -4,22 +4,21 @@
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Don't look for the week's theme yet. Open the four readings and read them from beginning to end. Let each one finish what it has to say.
+Don't look for the week's theme yet. It is the third week of Advent, and we read while we wait — waiting for the One who is to come. Open the four readings and read them from beginning to end. Let each one finish what it has to say.
 
 A prophet announces. A psalmist sings and pleads. An apostle closes a letter. The Gospel takes us to the place where John is questioned. Four voices, and they do not sound alike. Don't fold them into one sentence before you have heard them.
 
-Isaiah 61:1–4, 8–11: hear first where the anointed one is sent — good news for the poor, binding up the brokenhearted, release for the captives. By verse 4 the words move from the person to the city, and the ruins are to be rebuilt. In verse 8 the Lord speaks for himself: he loves justice; he hates robbery and wrongdoing.
+Isaiah 61:1–4, 8–11: hear first where the anointed one is sent — good news for the poor, binding up the brokenhearted, release for the captives, and the year of the Lord's favor. By verse 4 the words move from the person to the city, and the ruins are to be rebuilt. In verse 8 the Lord speaks for himself: he loves justice; he hates robbery and wrongdoing.
 
 Psalm 126: it begins by remembering what God has already done, and it felt like a dream. Then it turns, and the remembering becomes a present-tense plea. People who have already come home are still asking God to bring them back. Stop at that turn.
 
-1 Thessalonians 5:16–24: read this as the end of a letter, not as loose sayings. From "rejoice always" to "he will do it," notice which sentences tell the church what to do, and which tell them what God has promised.
+1 Thessalonians 5:16–24: read this as the end of a letter, not as loose sayings. From "rejoice always" to "he will do it," notice which sentences tell the church what to do, and which tell them what God has promised. In verse 23 Paul carries the whole letter to that day — "at the coming of our Lord Jesus Christ" — kept blameless.
 
 John 1:6–8, 19–28: the narrator tells you first why John came — to bear witness to the light. Then the people from Jerusalem ask him who he is. Listen for the sentence where John stops saying who he is not, and the attention moves to someone else.
 
-
 When you have read them all, don't hurry to tie them into one answer. Carry one line you don't yet understand into tomorrow.
 
-Lord, let me read to the end today, and hear clearly. Where I don't yet understand, keep me from rushing to a conclusion — and from walking away. Amen.
+Lord, let me read to the end today, and hear clearly. The day of your coming has not yet arrived; keep me waiting without rushing to a conclusion — and without walking away. Amen.
 
 ---
 

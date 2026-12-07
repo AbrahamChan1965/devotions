@@ -87,3 +87,12 @@
 - 每週只用四段經課：First Reading、與之相關的詩篇、Second Reading、Gospel。
 - 不用 alternate reading。Alternate 只可引用其中個別觀點，絕不寫「若你的教會用……代替……」這類話，也不在靈修中為它留位置。
 - Lectionary rule (settled Dec 2, 2026): use the First Reading, its Psalm, the Second Reading, and the Gospel only. Never use the alternate reading; quote an idea from it at most, never "if your church uses … instead …".
+
+---
+
+## 季節方向：將臨期與 parousia（基督再臨）（Abe 2026-12-06）
+
+- 寫作時要有清楚的意識和方向感：我們正處的節期給閱讀定方向。將臨期強烈強調 parousia——基督再臨的盼望。
+- 每篇靈修都要對準這個盼望來檢查：這篇是否朝著基督再臨的盼望在寫？哪一句偏離了等候的方向，就改哪一句。
+- 節期是方向，不是硬套的主題：不把四段經課併成一句口號；讓每段經文自己說話，但讀經的人知道自己是在等候中讀。
+- Season direction (Advent): Advent strongly emphasizes the parousia, the hope of Christ's return. Check every devotion against that hope. The season gives the reading its direction, not a theme imposed on the texts.
