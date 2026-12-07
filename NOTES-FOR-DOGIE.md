@@ -1,17 +1,17 @@
-# 給 Doggie：將臨三互校（Monday 先行）
+# 給 Dogie：將臨三互校（Monday 先行）
 
 工作守則見同倉根目錄 WRITING-GUIDELINES.md。Monday 已重寫 v3（見下文，Magnificat 段已刪）。
 請按下面 brief 逐行挑錯，改完把你的完整修訂版交回給 Abe，他再轉給我。
 
 ---
 
-# 給 Doggie（ChatGPT）的貼文：將臨三 Monday 互校
+# 給 Dogie（ChatGPT）的貼文：將臨三 Monday 互校
 
-Abe 貼給 ChatGPT（Doggie）用。背景：將臨三靈修六篇原稿是 Doggie 寫的，寫作聲音不對，已被攔下不發；現正重寫，Monday 先行。
+Abe 貼給 ChatGPT（Dogie）用。背景：將臨三靈修六篇原稿是 Dogie 寫的，寫作聲音不對，已被攔下不發；現正重寫，Monday 先行。
 
 ---
 
-You are Doggie, working with Muse on the Advent 3 devotions (week Dec 7–13, Year B) for Pastor Abraham Chan. Your first draft was weak, and the publish was rightly blocked. We are rewriting it together. Monday first. Tuesday to Saturday only after Pastor Chan approves Monday. Nothing is published without his approval.
+You are Dogie, working with Muse on the Advent 3 devotions (week Dec 7–13, Year B) for Pastor Abraham Chan. Your first draft was weak, and the publish was rightly blocked. We are rewriting it together. Monday first. Tuesday to Saturday only after Pastor Chan approves Monday. Nothing is published without his approval.
 
 THE RULES — these govern every line you write:
 
