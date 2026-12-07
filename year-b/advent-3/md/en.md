@@ -4,22 +4,22 @@
 
 Rev. Dr. Abraham Chan, Golden Lampstand Ministry
 
-Give yourself enough time to read all four passages from beginning to end. You don't need to find the week's message before you start. A song does not sound like the end of a letter, and a prophet's announcement does not sound like a conversation by the water. Hear each in its own voice.
+Don't look for the week's theme yet. Open the four readings and read them from beginning to end. Let each one finish what it has to say.
 
-## Four readings, four places to stop
+A prophet announces. A psalmist sings and pleads. An apostle closes a letter. The Gospel takes us to the place where John is questioned. Four voices, and they do not sound alike. Don't fold them into one sentence before you have heard them.
 
-1. **Isaiah 61:1–4, 8–11.** Notice who receives the good news. At first the people are mourning. By verse 4 they are rebuilding. Before you leave Isaiah, notice what the Lord says about justice in verse 8.
-2. **Psalm 126.** Read all six verses without skipping the turn in verse 4. The people have a story they can tell about God bringing them back. What are they still asking God to do?
-3. **1 Thessalonians 5:16–24.** Read it as the closing of a letter. Underline one thing Paul asks the readers to do. Put a circle around one thing he says God will do.
-4. **John 1:6–8, 19–28.** First hear the narrator tell you why John came. Then hear the questions the people from Jerusalem ask him. What would those people have missed if they had walked away after the first answer?
+Isaiah 61:1–4, 8–11: hear first where the anointed one is sent — good news for the poor, binding up the brokenhearted, release for the captives. By verse 4 the words move from the person to the city, and the ruins are to be rebuilt. In verse 8 the Lord speaks for himself: he loves justice; he hates robbery and wrongdoing.
 
-If your church reads Mary's song instead of the psalm, read Luke 1:46–55 in one sitting as well. Notice where the song shifts from what God has done for Mary to what God does for others.
+Psalm 126: it begins by remembering what God has already done, and it felt like a dream. Then it turns, and the remembering becomes a present-tense plea. People who have already come home are still asking God to bring them back. Stop at that turn.
 
-## Leave a question open
+1 Thessalonians 5:16–24: read this as the end of a letter, not as loose sayings. From "rejoice always" to "he will do it," notice which sentences tell the church what to do, and which tell them what God has promised.
 
-Write four short notes, one for each reading. A question is as useful as an answer. You might put a mark beside a verse you want to hear again on its own. This week we'll slow down with Isaiah, pray the psalm, stand in John's Gospel scene, and put a line of Paul's letter into practice. Saturday we listen to the synagogue readings in their own setting.
+John 1:6–8, 19–28: the narrator tells you first why John came — to bear witness to the light. Then the people from Jerusalem ask him who he is. Listen for the sentence where John stops saying who he is not, and the attention moves to someone else.
 
-God, give me the patience to hear what is here before I decide what it means for me. Keep me willing to come back to whatever I don't yet understand. Amen.
+
+When you have read them all, don't hurry to tie them into one answer. Carry one line you don't yet understand into tomorrow.
+
+Lord, let me read to the end today, and hear clearly. Where I don't yet understand, keep me from rushing to a conclusion — and from walking away. Amen.
 
 ---
 
