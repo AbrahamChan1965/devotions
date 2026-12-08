@@ -1,0 +1,10 @@
+name: 出口檢查（公開頁面不可有工作語言）
+on:
+  push:
+  pull_request:
+jobs:
+  check-public:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_public.py $(find . \( -name "*.html" -o -name "*.xml" \) -not -path "./.git/*")
