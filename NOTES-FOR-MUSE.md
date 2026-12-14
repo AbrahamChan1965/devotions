@@ -38,7 +38,7 @@ Order of work each week: study → theological map → Sunday sermon (zh + en) �
 | | Sermon theater | Devotions |
 |---|---|---|
 | Site | sermon.wordnspirit.com | devotions.wordnspirit.com |
-| Repo | `AbrahamChan1965/lectionary-sermon-` | `AbrahamChan1965/devotions` (this repo) |
+| Repo | `AbrahamChan1965/wns-deliverables-pipeline` | `AbrahamChan1965/devotions` (this repo) |
 | Content | Projected slides, PowerPoint 16:9 / 4:3, PDF | Mon–Sat devotions + Sunday sermon reader version (`{week}/sermon/`) |
 | Ready by | **Friday** of the week before, on the `{week}-preview` branch | **Friday** of the week before, on a week branch (e.g. `proper-29`, `advent-1`) |
 | Goes live | **Monday 00:00 (America/New_York)**, merged automatically by a weekly scheduled task; previous week moves to 藏經室 | **Same moment, Monday 00:00**: devotions and the Sunday sermon page go out together in one merge |
