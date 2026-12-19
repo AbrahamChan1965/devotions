@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Scroll, One King Awaited｜Devotions</title>
+<style>
+:root{--purple:#5b2a86;--purple-deep:#3d1c5e;--gold:#c6a13b;
+--paper:#fdfcf8;--wash:#f6f1e6;--ink:#1a1a1a;--gray:#6b6b6b;--hairline:#e3ddcf}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);
+font-family:"Noto Serif CJK TC","Songti TC","SimSun","Noto Serif",Georgia,serif}
+.sans{font-family:"Noto Serif",Georgia,"Helvetica Neue",Helvetica,Arial,"PingFang TC",sans-serif}
+.toprule{border-top:4px solid var(--ink);border-bottom:2px solid var(--gold);height:8px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 2rem}
+.masthead{display:block;text-align:center;padding:2rem 0 1.3rem;border-bottom:1px solid var(--ink)}
+.masthead .brand{font-weight:700}
+.masthead .brand a{font-variant:small-caps;letter-spacing:.26em;font-size:.88rem;color:var(--gold);text-decoration:none}
+.masthead span:last-child{display:block;margin-top:.7rem;font-size:.7rem;letter-spacing:.32em;color:var(--gray)}
+.masthead a{color:var(--gold);text-decoration:none}
+.crumb{margin:2.4rem 0 1.2rem;letter-spacing:.18em;font-size:.74rem;color:var(--gray);
+text-align:center;font-variant:small-caps}
+.crumb b{color:var(--gold);font-weight:600}
+.crumb a{color:var(--gold);text-decoration:none}
+h1{font-size:2.9rem;font-weight:700;letter-spacing:.04em;line-height:1.35;
+margin-bottom:.7rem;text-align:center}
+.sub{font-size:.95rem;color:var(--gray);letter-spacing:.24em;margin-bottom:2.2rem;
+text-align:center;font-variant:small-caps}
+.goldrule{border:0;border-top:2px solid var(--gold);margin:0 auto 2.4rem;width:64px}
+.kicker{text-align:center;letter-spacing:.32em;font-size:.78rem;color:var(--gold);font-weight:700;margin:0 0 1.1rem;font-variant:small-caps}
+.kairos{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:1.3rem .4rem;margin:0 0 3rem;font-size:1rem;line-height:1.9;font-style:italic}
+.kairos .k-label{letter-spacing:.32em;font-size:.72rem;color:var(--gold);font-weight:700;
+display:block;margin-bottom:.6rem;font-style:normal;font-variant:small-caps}
+.meta{border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);
+padding:1rem .2rem;margin-bottom:2.6rem;font-size:.88rem;line-height:2;color:var(--gray);
+letter-spacing:.1em;font-variant:small-caps;text-align:center}
+article p{font-size:1.12rem;line-height:2.05;margin-bottom:1.5rem;text-align:justify}
+article p:first-of-type::first-letter{font-size:3.1em;float:left;line-height:1;
+padding:.05em .12em 0 0;color:var(--purple);font-weight:700}
+article strong{}
+.nailbox{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:2.2rem 1rem;margin:3rem 0;text-align:center}
+.nailbox .n-label{letter-spacing:.35em;font-size:.72rem;color:var(--gold);display:block;
+margin-bottom:1rem;font-variant:small-caps;font-weight:700}
+.nailbox .n-text{font-size:1.38rem;font-weight:700;letter-spacing:.06em;line-height:1.85}
+.prayer{background:var(--wash);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:2rem 2.2rem;margin:3rem 0}
+.prayer h2{letter-spacing:.35em;font-size:.8rem;color:var(--gold);margin-bottom:1.2rem;
+font-variant:small-caps;text-align:center}
+.prayer p{font-size:1.08rem;line-height:2;margin:0}
+.cards{display:block;margin:2.5rem 0;border-top:1px solid var(--hairline)}
+.card{display:block;padding:1.5rem .2rem;border-bottom:1px solid var(--hairline);
+text-decoration:none;color:var(--ink)}
+@media (hover:hover){.card:hover .c-title{color:var(--gold)}}
+.card .c-day{letter-spacing:.25em;font-size:.7rem;color:var(--gold);font-weight:700;font-variant:small-caps}
+.card .c-title{font-size:1.3rem;font-weight:700;margin:.5rem 0 .4rem;letter-spacing:.03em}
+.card .c-sub{font-size:.88rem;color:var(--gray);line-height:1.7}
+.card.gold .c-day{color:var(--gold)}
+.daynav{display:flex;justify-content:space-between;border-top:1px solid var(--ink);
+margin-top:3.5rem;padding:1.6rem 0;letter-spacing:.12em;font-size:.82rem;font-variant:small-caps}
+.daynav a{color:var(--gold);text-decoration:none;font-weight:600}
+.hero{padding:4.5rem 0 3rem;text-align:center}
+.hero .kicker{letter-spacing:.32em;font-size:.78rem;color:var(--gold);font-weight:700;
+margin-bottom:1.4rem;font-variant:small-caps}
+.hero h1{font-size:3.4rem}
+.hero .deck{font-style:italic;font-size:1.15rem;line-height:1.9;color:var(--gray);margin-top:1.2rem}
+.hero .count{margin:1.8rem 0;font-size:1rem;letter-spacing:.14em;color:var(--gold)}
+.hero .count b{font-size:2.2rem;color:var(--gold);font-weight:700}
+.btnrow{display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:.95rem 2.2rem;letter-spacing:.2em;font-size:.82rem;
+text-decoration:none;font-weight:700;font-variant:small-caps}
+.btn.primary{background:var(--purple);color:#fff}
+.btn.ghost{border:1px solid var(--gold);color:var(--gold)}
+.section{margin:4rem 0}
+.section h2{text-align:center;letter-spacing:.32em;font-size:.9rem;color:var(--ink);
+font-weight:700;font-variant:small-caps;margin-bottom:1.8rem}
+.section h2::after{content:"";display:block;width:48px;border-top:2px solid var(--gold);margin:1rem auto 0}
+.season{display:flex;justify-content:space-between;padding:1.1rem .2rem;
+border-bottom:1px solid var(--hairline);font-size:1rem;letter-spacing:.06em}
+.season.now{color:var(--gold);font-weight:700}
+.season .tag{font-size:.7rem;letter-spacing:.2em;color:var(--gold);font-weight:700;font-variant:small-caps}
+.reading{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+padding:1rem .2rem;border-bottom:1px solid var(--hairline)}
+.reading .r-label{letter-spacing:.16em;font-size:.74rem;color:var(--gold);font-weight:700;
+white-space:nowrap;font-variant:small-caps}
+.reading .r-refs{font-size:1rem;text-align:right;line-height:1.9}
+.reading .r-refs a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+@media (hover:hover){.reading .r-refs a:hover{color:var(--gold)}}
+.reading .r-refs .ver{font-size:.7rem;letter-spacing:.1em;color:var(--gray);
+border:1px solid var(--hairline);padding:.1em .5em;margin-left:.4em;white-space:nowrap}
+.lyric-label{text-align:center;letter-spacing:.3em;font-size:.78rem;color:var(--gold);
+font-weight:700;margin:2rem 0 .8rem;font-variant:small-caps}
+.lyrics{text-align:center}
+.lyrics p{font-size:1.1rem;line-height:2.1;margin-bottom:1.2rem}
+footer{margin-top:3rem;padding:2.5rem 0 3.5rem;text-align:center;border-top:4px double var(--ink)}
+.forn{text-align:center;margin-bottom:1rem}
+.forn::before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+footer .fbrand{letter-spacing:.3em;font-size:.78rem;color:var(--gold);font-weight:700;
+margin-bottom:.8rem;font-variant:small-caps}
+footer .fnote{font-size:.78rem;color:var(--gray);letter-spacing:.08em;line-height:2}
+footer a{color:var(--gold)}
+@media (prefers-color-scheme:dark){
+body{background:#141414;color:#f2f2f2}
+.toprule{border-color:#f2f2f2}
+.masthead{border-color:#3a3a3a}
+.meta,.crumb,.sub{color:#a8a8a8}
+.meta{border-color:#3a3a3a}
+.card{color:#f2f2f2;border-color:#3a3a3a}
+.cards{border-color:#3a3a3a}
+.card .c-sub{color:#a8a8a8}
+.prayer{background:#1e1a26;border-color:#3a3a3a}
+.kairos{border-color:#555}
+article p{color:#ececec}
+.season{border-color:#3a3a3a}
+.daynav{border-color:#555}
+.reading{border-color:#3a3a3a}
+.nailbox{border-color:#555}
+footer{border-color:#777}
+.section h2{color:#f2f2f2}}
+@media (max-width:640px){html[lang="zh-Hant"] h1{font-size:1.7rem}html[lang="en"] h1{font-size:1.4rem;text-wrap:balance}.hero h1{font-size:2.5rem}.wrap{padding:0 1.3rem}
+/* 手機點按區：經文連結加到 ~44px 高，各種觸控手機都好點 */
+.reading .r-refs a{display:inline-block;padding:.55em .3em}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html[lang="en"] body{font-family:"Noto Serif",Georgia,"Helvetica Neue",Helvetica,Arial,sans-serif}
+html[lang="en"] article p{font-size:1.25rem;line-height:1.75}
+html[lang="en"] .lyrics p{font-size:1.2rem;line-height:1.8}
+html[lang="en"] .prayer p{font-size:1.18rem;line-height:1.8}
+html[lang="en"] .kairos{font-size:1.05rem;line-height:1.85}
+@media (max-width:640px){
+article p{font-size:1.18rem;line-height:1.95}
+html[lang="en"] article p{font-size:1.32rem;line-height:1.7}
+html[lang="en"] .lyrics p{font-size:1.25rem}
+.nailbox .n-text{font-size:1.2rem}}
+</style>
+<style id="reading-type">/* 閱讀字體：手機、平板、電腦分別校準（Proper 28 起） */
+html[lang="zh-Hant"] body{font-family:"Songti TC","Noto Serif TC","Noto Serif CJK TC","Source Han Serif TC","Source Han Serif","PMingLiU",serif}
+html[lang="en"] body{font-family:"Iowan Old Style","Charter","Bitstream Charter","Sitka Text","Cambria","Georgia","Noto Serif",serif}
+html[lang="en"] article p,html[lang="en"] .kairos{font-family:inherit}
+article p{font-weight:400;-webkit-font-smoothing:antialiased;font-kerning:normal}
+html[lang="zh-Hant"] article p{text-align:justify;letter-spacing:.02em}
+html[lang="en"] article p{text-align:left;hyphens:auto;-webkit-hyphens:auto;text-rendering:optimizeLegibility}
+article p:first-of-type::first-letter{font-size:inherit;float:none;padding:0;color:inherit;font-weight:inherit;line-height:inherit}
+article h2{font-weight:700!important;letter-spacing:.02em!important;line-height:1.45!important}
+
+/* 電腦（1025px 以上） */
+.wrap{max-width:46rem}
+html[lang="zh-Hant"] article p{font-size:1.375rem;line-height:2}
+html[lang="en"] article p{font-size:1.375rem;line-height:1.7}
+article h2{font-size:1.6rem!important;margin:2.8rem 0 1.1rem!important}
+.reading .r-refs{font-size:1.1rem}
+.reading .r-label,.crumb,.kicker,.card .c-day{font-size:.9rem}
+.sub{font-size:1rem}
+.card .c-title{font-size:1.45rem}.card .c-sub{font-size:1rem}
+.kairos{font-size:1.15rem;line-height:1.9}
+.nailbox .n-text{font-size:1.6rem}
+.daynav{font-size:.95rem}
+
+/* 平板（641–1024px） */
+@media (max-width:1024px){
+.wrap{max-width:42rem;padding:0 2.2rem}
+html[lang="zh-Hant"] article p{font-size:1.3125rem;line-height:2}
+html[lang="en"] article p{font-size:1.3125rem;line-height:1.65}
+article h2{font-size:1.5rem!important}
+}
+
+/* 手機（640px 以下） */
+@media (max-width:640px){
+.wrap{padding:0 1.25rem}
+html[lang="zh-Hant"] h1{font-size:1.85rem}
+html[lang="en"] h1{font-size:1.75rem;text-wrap:balance}
+html[lang="zh-Hant"] article p{font-size:1.3125rem;line-height:1.9;letter-spacing:.01em;text-align:start}
+article p[style*="var(--gray)"]{font-size:1.05rem!important}
+html[lang="en"] article p{font-size:1.3125rem;line-height:1.6}
+article p{margin-bottom:1.35rem}
+article h2{font-size:1.45rem!important;margin:2.4rem 0 .9rem!important}
+.reading{flex-direction:column;align-items:flex-start;gap:.2rem}
+.reading .r-refs{font-size:1.1rem;text-align:left}
+.reading .r-label,.crumb,.kicker,.card .c-day,.sub,.daynav{font-size:.875rem}
+.reading .r-refs .ver{font-size:.8rem}
+.card .c-title{font-size:1.35rem}.card .c-sub{font-size:1rem}
+.kairos{font-size:1.15rem}
+.nailbox .n-text{font-size:1.45rem}
+.masthead .brand a{font-size:.9rem}.masthead span:last-child{font-size:.85rem}
+}
+
+/* 英文首頁標題：一行 */
+html[lang="en"] .hero h1{white-space:nowrap;font-size:min(2.5rem,calc((100vw - 3rem) / 14.5));letter-spacing:0;line-height:1.3}
+</style>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="zh-Hant" href="/year-b/advent-4/mon/index.html">
+</head>
+<body><div class="toprule"></div><div class="wrap">
+<div class="masthead sans"><span class="brand"><a href="/en/index.html">聖言靈禱 DEVOTIONS · WORDNSPIRIT</a></span><span><a href="/year-b/christmas-1/sat/index.html" lang="zh-Hant">中文</a> · <a href="/en/year-b/christmas-1/sat/index.html" lang="en">EN</a></span></div>
+<div class="crumb sans"><a href="/en/index.html">Home</a> ／ <b>Christmas 1 · Saturday Sabbatum</b></div>
+<h1>One Scroll, One King Awaited</h1><div class="sub sans">Saturday · Sabbath · Sabbatum</div><hr class="goldrule">
+<div class="section" style="margin:0 0 2.2rem"><h2 class="sans">Today's synagogue readings</h2>
+<div class="reading"><span class="r-label sans">Torah</span><span class="r-refs">Vayechi · Genesis 47:28–50:26 <a href="/bible/asv/genesis/47/index.html#v28">Read<span class="ver sans">ASV</span></a> <a href="/bible/jps/genesis/47/index.html#v28">JPS<span class="ver sans">JPS 1917</span></a></span></div>
+<div class="reading"><span class="r-label sans">Prophets</span><span class="r-refs">1 Kings 2:1–12 <a href="/bible/asv/1-kings/2/index.html#v1">Read<span class="ver sans">ASV</span></a> <a href="/bible/jps/1-kings/2/index.html#v1">JPS<span class="ver sans">JPS 1917</span></a></span></div>
+<div class="reading"><span class="r-label sans">Gospel</span><span class="r-refs">Luke 2:25–38 <a href="/bible/asv/luke/2/index.html#v25">Read<span class="ver sans">ASV</span></a></span></div>
+</div>
+<article><p>On Christmas night, when the sun goes down, the Jewish Sabbath begins. While we fold up the wrapping paper, the synagogues across town light two candles. Tomorrow morning they will unroll the Torah scroll and read at the bedside of a dying Jacob.</p><p>Jacob calls his twelve sons around him. When he comes to Judah, he speaks a sentence that has been turned over for three thousand years: "The sceptre shall not depart from Judah, nor the ruler's staff from between his feet, until Shiloh come; and unto him shall the obedience of the peoples be" (Gen. 49:10).</p><p>The Hebrew here reads "until Shiloh come," and no one has ever settled what Shiloh means. But in the first century or so after Christ, when Jewish scholars put the Torah into Aramaic for their own congregations, they rendered the line plainly: "until the Messiah comes, to whom the kingdom belongs." The church did not hand them that reading. It is the synagogue's own hope, read out of its own scroll.</p><p>The Haftarah follows David to his deathbed. He charges Solomon to keep the ways of the Lord, and then "David slept with his fathers and was buried in the city of David" (1 Kgs. 2:10). The king died. The staff passed on. Later the kingdom split, the people went into exile, the temple fell. The scepter was still waiting.</p><p>The rabbis saw the waiting too. In Isaiah 9:7, "Of the increase of his government and of peace there shall be no end," the Hebrew word for "increase" has, in the middle of it, a letter written in the closed form used only at the end of a word. The Talmud records a teacher's explanation: God meant to make King Hezekiah the Messiah, and it did not happen, so the letter was closed. In the same discussion the rabbis quote another line from Isaiah: "Watchman, what of the night?" (Isa. 21:11). The night was not over.</p><p>So this week the synagogue and the church are reading about the same house of David. The synagogue reads of David's death; the church reads of David's son being born. In the Old Testament, "the city of David" means Zion in Jerusalem. Luke gives the name to Bethlehem instead, the village where David kept sheep as a boy.</p><p>The difference between us is not that one side hopes and the other doesn't. Both are waiting for the one who will rule. The difference comes down to one question: has he already come?</p><p>The church was not the first to put that question to Israel. A baby forty days old was carried into the temple, and an old Jewish man named Simeon took him in his arms and said to his mother: "Behold, this child is set for the falling and the rising of many in Israel; and for a sign which is spoken against; yea and a sword shall pierce through thine own soul; that thoughts out of many hearts may be revealed" (Luke 2:34-35).</p><p>Simeon saw, and he saw ahead of time that many would not. Paul, a Jew and a Pharisee by training, put it more bluntly years later: "But unto this day, whensoever Moses is read, a veil lieth upon their heart. But whensoever it shall turn to the Lord, the veil is taken away" (2 Cor. 3:15-16). Tomorrow morning Moses will be read. "Until Shiloh comes" is on that very scroll, and the veil is still there.</p><p>Paul did not say this standing outside the door and pointing in. He wrote: "I have great sorrow and unceasing pain in my heart. For I could wish that I myself were anathema from Christ for my brethren's sake, my kinsmen according to the flesh" (Rom. 9:2-3). When he named the hardening, he called it partial, and he did not call it final: "a hardening in part hath befallen Israel, until the fulness of the Gentiles be come in; and so all Israel shall be saved" (Rom. 11:25-26).</p><p>So when I read the synagogue's portion this week, I am not counting what others fail to see. I am finding out where I stand. If I, a Gentile, can read Genesis 49:10 and see Christ in it, it is because the veil was lifted from my heart, not because I am the sharper reader. Paul opened that same sentence with a warning to people like me: "Lest ye be wise in your own conceits."</p><p>Paul uses a picture too. Israel is like an old olive tree. Some of its branches were broken off, and we Gentiles are wild olive shoots grafted in. "thou, being a wild olive, wast grafted in among them, and didst become partaker with them of the root of the fatness of the olive tree; glory not over the branches: but if thou gloriest, it is not thou that bearest the root, but the root thee" (Rom. 11:17-18). For two thousand years the grafted branches have often forgotten that. They have boasted over the natural branches, and at times treated them with hatred. The church has to own that. But Paul hopes for something else: "how much more shall these, which are the natural branches, be grafted into their own olive tree?" (11:24). One tree, one root. The new branches and the old are waiting for the same Messiah.</p><p>Last Sunday the synagogues kept the fast of the tenth of Tevet, remembering the day Babylon laid siege to Jerusalem. They are still fasting for Jerusalem. Luke tells of someone else who fasted. Anna was in her eighties and never left the temple, worshipping "with fastings and supplications night and day." When she saw the child, she "gave thanks unto God, and spake of him to all them that were looking for the redemption of Jerusalem" (Luke 2:37-38).</p><p>Anna was a Jew speaking to Jews. Tomorrow the church reads Isaiah: "For Zion's sake will I not hold my peace, and for Jerusalem's sake I will not rest" (Isa. 62:1). On this Sabbath, what I can do is refuse to keep quiet: bear witness to the child who was carried into the temple, and pray for my brothers who are still waiting.</p><div class="prayer"><h2>Prayer</h2><p>Lord Jesus, you are David's son and David's Lord. You lifted the veil from my heart first; keep me from being wise in my own sight. Today, as Moses is read in the synagogues, turn many hearts to you and take the veil away. Let me see you as Simeon did and speak of you as Anna did, until all Israel is saved and the obedience of the peoples is yours. Amen.</p></div><p style="color:var(--gray);font-size:.9rem">Scripture quotations are from the American Standard Version (ASV), 1901.</p></article>
+</div>
+<footer>
+<div class="forn"></div><div class="fbrand sans">基督燈台事工｜聖言靈禱<br>Golden Lampstand Ministry: Word and Spirit</div>
+<div class="fnote sans">devotions.wordnspirit.com</div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b665003e831d4b8d85237f03a223c6a3"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>

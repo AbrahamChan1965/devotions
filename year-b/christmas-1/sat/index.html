@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一捲經卷，等同一位王｜Devotions</title>
+<style>
+:root{--purple:#5b2a86;--purple-deep:#3d1c5e;--gold:#c6a13b;
+--paper:#fdfcf8;--wash:#f6f1e6;--ink:#1a1a1a;--gray:#6b6b6b;--hairline:#e3ddcf}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);
+font-family:"Noto Serif CJK TC","Songti TC","SimSun","Noto Serif",Georgia,serif}
+.sans{font-family:"Noto Serif",Georgia,"Helvetica Neue",Helvetica,Arial,"PingFang TC",sans-serif}
+.toprule{border-top:4px solid var(--ink);border-bottom:2px solid var(--gold);height:8px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 2rem}
+.masthead{display:block;text-align:center;padding:2rem 0 1.3rem;border-bottom:1px solid var(--ink)}
+.masthead .brand{font-weight:700}
+.masthead .brand a{font-variant:small-caps;letter-spacing:.26em;font-size:.88rem;color:var(--gold);text-decoration:none}
+.masthead span:last-child{display:block;margin-top:.7rem;font-size:.7rem;letter-spacing:.32em;color:var(--gray)}
+.masthead a{color:var(--gold);text-decoration:none}
+.crumb{margin:2.4rem 0 1.2rem;letter-spacing:.18em;font-size:.74rem;color:var(--gray);
+text-align:center;font-variant:small-caps}
+.crumb b{color:var(--gold);font-weight:600}
+.crumb a{color:var(--gold);text-decoration:none}
+h1{font-size:2.9rem;font-weight:700;letter-spacing:.04em;line-height:1.35;
+margin-bottom:.7rem;text-align:center}
+.sub{font-size:.95rem;color:var(--gray);letter-spacing:.24em;margin-bottom:2.2rem;
+text-align:center;font-variant:small-caps}
+.goldrule{border:0;border-top:2px solid var(--gold);margin:0 auto 2.4rem;width:64px}
+.kicker{text-align:center;letter-spacing:.32em;font-size:.78rem;color:var(--gold);font-weight:700;margin:0 0 1.1rem;font-variant:small-caps}
+.kairos{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:1.3rem .4rem;margin:0 0 3rem;font-size:1rem;line-height:1.9;font-style:italic}
+.kairos .k-label{letter-spacing:.32em;font-size:.72rem;color:var(--gold);font-weight:700;
+display:block;margin-bottom:.6rem;font-style:normal;font-variant:small-caps}
+.meta{border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);
+padding:1rem .2rem;margin-bottom:2.6rem;font-size:.88rem;line-height:2;color:var(--gray);
+letter-spacing:.1em;font-variant:small-caps;text-align:center}
+article p{font-size:1.12rem;line-height:2.05;margin-bottom:1.5rem;text-align:justify}
+article p:first-of-type::first-letter{font-size:3.1em;float:left;line-height:1;
+padding:.05em .12em 0 0;color:var(--purple);font-weight:700}
+article strong{}
+.nailbox{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:2.2rem 1rem;margin:3rem 0;text-align:center}
+.nailbox .n-label{letter-spacing:.35em;font-size:.72rem;color:var(--gold);display:block;
+margin-bottom:1rem;font-variant:small-caps;font-weight:700}
+.nailbox .n-text{font-size:1.38rem;font-weight:700;letter-spacing:.06em;line-height:1.85}
+.prayer{background:var(--wash);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+padding:2rem 2.2rem;margin:3rem 0}
+.prayer h2{letter-spacing:.35em;font-size:.8rem;color:var(--gold);margin-bottom:1.2rem;
+font-variant:small-caps;text-align:center}
+.prayer p{font-size:1.08rem;line-height:2;margin:0}
+.cards{display:block;margin:2.5rem 0;border-top:1px solid var(--hairline)}
+.card{display:block;padding:1.5rem .2rem;border-bottom:1px solid var(--hairline);
+text-decoration:none;color:var(--ink)}
+@media (hover:hover){.card:hover .c-title{color:var(--gold)}}
+.card .c-day{letter-spacing:.25em;font-size:.7rem;color:var(--gold);font-weight:700;font-variant:small-caps}
+.card .c-title{font-size:1.3rem;font-weight:700;margin:.5rem 0 .4rem;letter-spacing:.03em}
+.card .c-sub{font-size:.88rem;color:var(--gray);line-height:1.7}
+.card.gold .c-day{color:var(--gold)}
+.daynav{display:flex;justify-content:space-between;border-top:1px solid var(--ink);
+margin-top:3.5rem;padding:1.6rem 0;letter-spacing:.12em;font-size:.82rem;font-variant:small-caps}
+.daynav a{color:var(--gold);text-decoration:none;font-weight:600}
+.hero{padding:4.5rem 0 3rem;text-align:center}
+.hero .kicker{letter-spacing:.32em;font-size:.78rem;color:var(--gold);font-weight:700;
+margin-bottom:1.4rem;font-variant:small-caps}
+.hero h1{font-size:3.4rem}
+.hero .deck{font-style:italic;font-size:1.15rem;line-height:1.9;color:var(--gray);margin-top:1.2rem}
+.hero .count{margin:1.8rem 0;font-size:1rem;letter-spacing:.14em;color:var(--gold)}
+.hero .count b{font-size:2.2rem;color:var(--gold);font-weight:700}
+.btnrow{display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:.95rem 2.2rem;letter-spacing:.2em;font-size:.82rem;
+text-decoration:none;font-weight:700;font-variant:small-caps}
+.btn.primary{background:var(--purple);color:#fff}
+.btn.ghost{border:1px solid var(--gold);color:var(--gold)}
+.section{margin:4rem 0}
+.section h2{text-align:center;letter-spacing:.32em;font-size:.9rem;color:var(--ink);
+font-weight:700;font-variant:small-caps;margin-bottom:1.8rem}
+.section h2::after{content:"";display:block;width:48px;border-top:2px solid var(--gold);margin:1rem auto 0}
+.season{display:flex;justify-content:space-between;padding:1.1rem .2rem;
+border-bottom:1px solid var(--hairline);font-size:1rem;letter-spacing:.06em}
+.season.now{color:var(--gold);font-weight:700}
+.season .tag{font-size:.7rem;letter-spacing:.2em;color:var(--gold);font-weight:700;font-variant:small-caps}
+.reading{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+padding:1rem .2rem;border-bottom:1px solid var(--hairline)}
+.reading .r-label{letter-spacing:.16em;font-size:.74rem;color:var(--gold);font-weight:700;
+white-space:nowrap;font-variant:small-caps}
+.reading .r-refs{font-size:1rem;text-align:right;line-height:1.9}
+.reading .r-refs a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+@media (hover:hover){.reading .r-refs a:hover{color:var(--gold)}}
+.reading .r-refs .ver{font-size:.7rem;letter-spacing:.1em;color:var(--gray);
+border:1px solid var(--hairline);padding:.1em .5em;margin-left:.4em;white-space:nowrap}
+.lyric-label{text-align:center;letter-spacing:.3em;font-size:.78rem;color:var(--gold);
+font-weight:700;margin:2rem 0 .8rem;font-variant:small-caps}
+.lyrics{text-align:center}
+.lyrics p{font-size:1.1rem;line-height:2.1;margin-bottom:1.2rem}
+footer{margin-top:3rem;padding:2.5rem 0 3.5rem;text-align:center;border-top:4px double var(--ink)}
+.forn{text-align:center;margin-bottom:1rem}
+.forn::before{content:"";display:inline-block;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+footer .fbrand{letter-spacing:.3em;font-size:.78rem;color:var(--gold);font-weight:700;
+margin-bottom:.8rem;font-variant:small-caps}
+footer .fnote{font-size:.78rem;color:var(--gray);letter-spacing:.08em;line-height:2}
+footer a{color:var(--gold)}
+@media (prefers-color-scheme:dark){
+body{background:#141414;color:#f2f2f2}
+.toprule{border-color:#f2f2f2}
+.masthead{border-color:#3a3a3a}
+.meta,.crumb,.sub{color:#a8a8a8}
+.meta{border-color:#3a3a3a}
+.card{color:#f2f2f2;border-color:#3a3a3a}
+.cards{border-color:#3a3a3a}
+.card .c-sub{color:#a8a8a8}
+.prayer{background:#1e1a26;border-color:#3a3a3a}
+.kairos{border-color:#555}
+article p{color:#ececec}
+.season{border-color:#3a3a3a}
+.daynav{border-color:#555}
+.reading{border-color:#3a3a3a}
+.nailbox{border-color:#555}
+footer{border-color:#777}
+.section h2{color:#f2f2f2}}
+@media (max-width:640px){html[lang="zh-Hant"] h1{font-size:1.7rem}html[lang="en"] h1{font-size:1.4rem;text-wrap:balance}.hero h1{font-size:2.5rem}.wrap{padding:0 1.3rem}
+/* 手機點按區：經文連結加到 ~44px 高，各種觸控手機都好點 */
+.reading .r-refs a{display:inline-block;padding:.55em .3em}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html[lang="en"] body{font-family:"Noto Serif",Georgia,"Helvetica Neue",Helvetica,Arial,sans-serif}
+html[lang="en"] article p{font-size:1.25rem;line-height:1.75}
+html[lang="en"] .lyrics p{font-size:1.2rem;line-height:1.8}
+html[lang="en"] .prayer p{font-size:1.18rem;line-height:1.8}
+html[lang="en"] .kairos{font-size:1.05rem;line-height:1.85}
+@media (max-width:640px){
+article p{font-size:1.18rem;line-height:1.95}
+html[lang="en"] article p{font-size:1.32rem;line-height:1.7}
+html[lang="en"] .lyrics p{font-size:1.25rem}
+.nailbox .n-text{font-size:1.2rem}}
+</style>
+<style id="reading-type">/* 閱讀字體：手機、平板、電腦分別校準（Proper 28 起） */
+html[lang="zh-Hant"] body{font-family:"Songti TC","Noto Serif TC","Noto Serif CJK TC","Source Han Serif TC","Source Han Serif","PMingLiU",serif}
+html[lang="en"] body{font-family:"Iowan Old Style","Charter","Bitstream Charter","Sitka Text","Cambria","Georgia","Noto Serif",serif}
+html[lang="en"] article p,html[lang="en"] .kairos{font-family:inherit}
+article p{font-weight:400;-webkit-font-smoothing:antialiased;font-kerning:normal}
+html[lang="zh-Hant"] article p{text-align:justify;letter-spacing:.02em}
+html[lang="en"] article p{text-align:left;hyphens:auto;-webkit-hyphens:auto;text-rendering:optimizeLegibility}
+article p:first-of-type::first-letter{font-size:inherit;float:none;padding:0;color:inherit;font-weight:inherit;line-height:inherit}
+article h2{font-weight:700!important;letter-spacing:.02em!important;line-height:1.45!important}
+
+/* 電腦（1025px 以上） */
+.wrap{max-width:46rem}
+html[lang="zh-Hant"] article p{font-size:1.375rem;line-height:2}
+html[lang="en"] article p{font-size:1.375rem;line-height:1.7}
+article h2{font-size:1.6rem!important;margin:2.8rem 0 1.1rem!important}
+.reading .r-refs{font-size:1.1rem}
+.reading .r-label,.crumb,.kicker,.card .c-day{font-size:.9rem}
+.sub{font-size:1rem}
+.card .c-title{font-size:1.45rem}.card .c-sub{font-size:1rem}
+.kairos{font-size:1.15rem;line-height:1.9}
+.nailbox .n-text{font-size:1.6rem}
+.daynav{font-size:.95rem}
+
+/* 平板（641–1024px） */
+@media (max-width:1024px){
+.wrap{max-width:42rem;padding:0 2.2rem}
+html[lang="zh-Hant"] article p{font-size:1.3125rem;line-height:2}
+html[lang="en"] article p{font-size:1.3125rem;line-height:1.65}
+article h2{font-size:1.5rem!important}
+}
+
+/* 手機（640px 以下） */
+@media (max-width:640px){
+.wrap{padding:0 1.25rem}
+html[lang="zh-Hant"] h1{font-size:1.85rem}
+html[lang="en"] h1{font-size:1.75rem;text-wrap:balance}
+html[lang="zh-Hant"] article p{font-size:1.3125rem;line-height:1.9;letter-spacing:.01em;text-align:start}
+article p[style*="var(--gray)"]{font-size:1.05rem!important}
+html[lang="en"] article p{font-size:1.3125rem;line-height:1.6}
+article p{margin-bottom:1.35rem}
+article h2{font-size:1.45rem!important;margin:2.4rem 0 .9rem!important}
+.reading{flex-direction:column;align-items:flex-start;gap:.2rem}
+.reading .r-refs{font-size:1.1rem;text-align:left}
+.reading .r-label,.crumb,.kicker,.card .c-day,.sub,.daynav{font-size:.875rem}
+.reading .r-refs .ver{font-size:.8rem}
+.card .c-title{font-size:1.35rem}.card .c-sub{font-size:1rem}
+.kairos{font-size:1.15rem}
+.nailbox .n-text{font-size:1.45rem}
+.masthead .brand a{font-size:.9rem}.masthead span:last-child{font-size:.85rem}
+}
+
+/* 英文首頁標題：一行 */
+html[lang="en"] .hero h1{white-space:nowrap;font-size:min(2.5rem,calc((100vw - 3rem) / 14.5));letter-spacing:0;line-height:1.3}
+</style>
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="/en/year-b/christmas-1/sat/index.html">
+</head>
+<body><div class="toprule"></div><div class="wrap">
+<div class="masthead sans"><span class="brand"><a href="/index.html">聖言靈禱 DEVOTIONS · WORDNSPIRIT</a></span><span><a href="/year-b/christmas-1/sat/index.html" lang="zh-Hant">中文</a> · <a href="/en/year-b/christmas-1/sat/index.html" lang="en">EN</a></span></div>
+<div class="crumb sans"><a href="/index.html">首頁</a> ／ <b>聖誕後第一主日 · 週六安息日</b></div>
+<h1>同一捲經卷，等同一位王</h1><div class="sub sans">週六安息日 · Sabbatum</div><hr class="goldrule">
+<div class="section" style="margin:0 0 2.2rem"><h2 class="sans">今日會堂誦讀</h2>
+<div class="reading"><span class="r-label sans">妥拉讀經</span><span class="r-refs">Vayechi · 創世記 47:28–50:26 <a href="/bible/cuv/genesis/47/index.html#v28">讀經<span class="ver sans">和合本</span></a> <a href="/bible/jps/genesis/47/index.html#v28">JPS<span class="ver sans">JPS 1917</span></a></span></div>
+<div class="reading"><span class="r-label sans">先知書</span><span class="r-refs">列王紀上 2:1–12 <a href="/bible/cuv/1-kings/2/index.html#v1">讀經<span class="ver sans">和合本</span></a> <a href="/bible/jps/1-kings/2/index.html#v1">JPS<span class="ver sans">JPS 1917</span></a></span></div>
+<div class="reading"><span class="r-label sans">福音</span><span class="r-refs">路加福音 2:25–38 <a href="/bible/cuv/luke/2/index.html#v25">讀經<span class="ver sans">和合本</span></a></span></div>
+</div>
+<article><p>聖誕節晚上，太陽一落，猶太人的安息日就開始了。我們這邊收拾包裝紙，城裡的會堂點起兩支蠟燭。明天早上，他們要把妥拉的經卷捲開，讀到雅各臨終的床邊。</p><p>雅各把十二個兒子叫到跟前。輪到猶大，他說了一句幾千年來被人反覆咀嚼的話：「圭必不離猶大，杖必不離他兩腳之間，直等細羅來到，萬民都必歸順。」（創 49:10）</p><p>「細羅」是甚麼，到今天還沒有定論。可是主後一、二世紀，猶太人自己把妥拉譯成亞蘭文的時候，這一句直接譯成：「直到彌賽亞來到，國度是屬於他的。」這不是教會替他們讀出來的，是會堂自己讀出來的盼望。</p><p>先知書接著讀大衛臨終。他囑咐所羅門遵行神的道，然後「大衛與他列祖同睡，葬在大衛城」（王上 2:10）。王死了，杖傳下去了。後來國分裂，百姓被擄，聖殿被毀。圭還在等。</p><p>拉比們也看見這個等。以賽亞書 9:7「他的政權與平安必加增無窮」，「加增」這個字的中間，有一個字母寫成了只用在字尾的封口字形。《塔木德》記下一位拉比的解釋：神本來要立希西家作彌賽亞，這事沒有成，所以那個字母封住了。同一段討論裡，他們引了以賽亞的另一句話：「守望的啊，夜裡如何？」（賽 21:11）夜還沒有過去。</p><p>這一週，會堂和教會讀的是同一個大衛家。會堂讀大衛之死，教會讀大衛之子降生。舊約說「大衛城」，指的是耶路撒冷的錫安；路加卻把這個名字給了伯利恆，大衛小時候放羊的地方。</p><p>所以分歧不在有沒有盼望。兩邊都在等那位要掌權的。分歧在一個問題上：祂是不是已經來了？</p><p>這個問題，最早不是教會拿去問會堂的。一個四十天大的嬰孩被抱進聖殿，一位叫西面的猶太老人把他接在手裡，對他母親說：「這孩子被立，是要叫以色列中許多人跌倒，許多人興起；又要作毀謗的話柄，叫許多人心裡的意念顯露出來。」（路 2:34-35）</p><p>西面看見了，也預先看見許多人會看不見。後來保羅說得更直接。他也是猶太人，法利賽人出身：「然而直到今日，每逢誦讀摩西書的時候，帕子還在他們心上。但他們的心幾時歸向主，帕子就幾時除去了。」（林後 3:15-16）明天早上，會堂裡誦讀的正是摩西的書。「直等細羅來到」就寫在那捲經卷上，帕子也還在。</p><p>保羅說這話，不是站在門外指著裡面。他說：「我是大有憂愁，心裡時常傷痛；為我弟兄、我骨肉之親，就是自己被咒詛，與基督分離，我也願意。」（羅 9:2-3）他說「以色列人有幾分是硬心的」，是幾分，不是全部，也不是永遠：「等到外邦人的數目添滿了，於是以色列全家都要得救。」（羅 11:25-26）</p><p>我讀這一週的會堂經文，不是去數別人看不見甚麼，是看清自己站在哪裡。我這個外邦人能讀懂創世記 49:10，是因為帕子從我心上被揭去了，不是因為我比較聰明。保羅在同一句話裡就提醒過：「恐怕你們自以為聰明。」</p><p>保羅還用了一個畫面。以色列像一棵老橄欖樹，有些枝子被折了下來；我們這些外邦人，是被接上去的野橄欖枝。「你這野橄欖得接在其中，一同得着橄欖根的肥汁，你就不可向舊枝子誇口；若是誇口，當知道不是你托着根，乃是根托着你。」（羅 11:17-18）兩千年來，被接上的枝子常常忘了這句話，向舊枝子誇口，甚至用仇恨相待。這是教會要承認的。保羅盼望的卻是另一件事：「何況這本樹的枝子，要接在本樹上呢！」（11:24）同一棵樹，同一條根，新枝子和舊枝子，都在等候同一位彌賽亞。</p><p>這個月二十日，會堂剛守過提別月十日的禁食，記念巴比倫圍困耶路撒冷。他們還在為耶路撒冷禁食。路加福音裡也有一位禁食的人。亞拿八十多歲，晝夜不離聖殿，禁食祈求。她看見那嬰孩，就「將孩子的事對一切盼望耶路撒冷得救贖的講說」（路 2:38）。</p><p>亞拿是猶太人，說給猶太人聽。明天主日要讀以賽亞書：「我因錫安必不靜默，為耶路撒冷必不息聲。」（賽 62:1）這個安息日，我能做的，是作一個不靜默的人：為那位被抱進聖殿的嬰孩作見證，也為還在等候的弟兄禱告。</p><div class="prayer"><h2>禱告</h2><p>主啊，祢是大衛的子孫，也是大衛的主。祢先揭去了我心上的帕子，我不敢自以為聰明。今天會堂裡誦讀摩西的書，求祢叫許多人的心歸向祢，帕子就除去。叫我像西面一樣看見祢，像亞拿一樣傳講祢，直到以色列全家得救，直到萬民都歸順祢。阿們。</p></div></article>
+</div>
+<footer>
+<div class="forn"></div><div class="fbrand sans">基督燈台事工｜聖言靈禱<br>Golden Lampstand Ministry: Word and Spirit</div>
+<div class="fnote sans">devotions.wordnspirit.com</div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b665003e831d4b8d85237f03a223c6a3"}'></script><!-- End Cloudflare Web Analytics --></body>
+</html>
